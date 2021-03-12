@@ -1,3 +1,7 @@
+# Conventions
+
+https://rust-lang.github.io/api-guidelines/naming.html#ad-hoc-conversions-follow-as_-to_-into_-conventions-c-conv
+
 # `unwrap` vs `expect`
 
 Rust doesn't have function overloading, so there should be a way to declare "unwrap with a message", and that is expected.
