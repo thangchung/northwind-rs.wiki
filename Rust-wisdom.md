@@ -18,7 +18,3 @@ About usage scenarios of "unwrap vs expect" Rust Book (Ch 9) says:
 into_inner() is simply (by convention) a method that consumes self and returns an inner, “wrapped” object. In this case, the BufWriter wraps the stdout. It moves it into itself in new, so here (as is often the case) into_inner is kind of the "reverse of new".
 
 In general, Rust methods are named "into_something when they consume self", avoiding clones as much as possible, and "to_something when they take &self", potentially cloning some data.
-
-# Traits
-- `From` and `Into`
-- `TryFrom` and `TryInto`
