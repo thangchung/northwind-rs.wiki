@@ -2,9 +2,9 @@
 - https://github.com/RisingGeek/twitter-clone
 - https://github.com/RisingGeek/twitter-clone-backend <=
 
-https://www.arewewebyet.org/
-https://cheats.rs/
-https://rust-unofficial.github.io/patterns/idioms/coercion-arguments.html
+- https://www.arewewebyet.org/
+- https://cheats.rs/
+- https://rust-unofficial.github.io/patterns/idioms/coercion-arguments.html
 
 # Refs project:
 - Auth: https://github.com/SakaDream/actix-web-rest-api-with-jwt/blob/master/src/middleware/auth_middleware.rs and https://github.com/biluohc/actixweb-sqlx-jwt/blob/master/src/middlewares/auth.rs
