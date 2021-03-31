@@ -1,3 +1,6 @@
+# eCommerce
+- https://vanilla-js-store.netlify.app <= we can borrow layout of this app
+
 # Twitter clone:
 - https://github.com/RisingGeek/twitter-clone
 - https://github.com/RisingGeek/twitter-clone-backend <=
