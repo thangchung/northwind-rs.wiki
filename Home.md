@@ -1,3 +1,5 @@
+"This project is currently under development, feedback and contributions encouraged!"
+
 # Northwind app
 - https://demos.radzen.com/dashboard
 - https://github.com/radzenhq/radzen-examples/tree/master/NorthwindDashboard
@@ -5,7 +7,7 @@
 - Use it boilerplate: https://github.com/fabienbellanger/actix-sqlx-boilerplate
 
 # eCommerce
-- https://vanilla-js-store.netlify.app <= we can borrow layout of this app
+- https://vanilla-js-store.netlify.app <= we can borrow the layout of this app
 
 # Twitter clone:
 - https://github.com/RisingGeek/twitter-clone
