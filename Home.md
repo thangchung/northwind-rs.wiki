@@ -2,6 +2,7 @@
 - https://demos.radzen.com/dashboard
 - https://github.com/radzenhq/radzen-examples/tree/master/NorthwindDashboard
 - https://docs.yugabyte.com/latest/sample-data/northwind/ <= postgresdb
+- Use it boilerplate: https://github.com/fabienbellanger/actix-sqlx-boilerplate
 
 # eCommerce
 - https://vanilla-js-store.netlify.app <= we can borrow layout of this app
