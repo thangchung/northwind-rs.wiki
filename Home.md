@@ -6,6 +6,7 @@
 - https://docs.yugabyte.com/latest/sample-data/northwind/ <= postgresdb
 - Use it boilerplate: https://github.com/fabienbellanger/actix-sqlx-boilerplate
 - async-graphql with very good approach: https://github.com/jayy-lmao/rust-cult-graphql-server
+- clean architecture on rs: https://github.com/jayy-lmao/clean-architecture-buckpal-rust
 
 # eCommerce
 - https://vanilla-js-store.netlify.app <= we can borrow the layout of this app
