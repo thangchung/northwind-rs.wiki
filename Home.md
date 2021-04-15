@@ -7,6 +7,7 @@
 - Use it boilerplate: https://github.com/fabienbellanger/actix-sqlx-boilerplate
 - async-graphql with very good approach: https://github.com/jayy-lmao/rust-cult-graphql-server
 - clean architecture on rs: https://github.com/jayy-lmao/clean-architecture-buckpal-rust
+- UI - nextjs on Tailwind: https://github.com/Charlie85270/tail-kit
 
 # eCommerce
 - https://vanilla-js-store.netlify.app <= we can borrow the layout of this app
