@@ -5,7 +5,9 @@
 - https://github.com/radzenhq/radzen-examples/tree/master/NorthwindDashboard
 - https://docs.yugabyte.com/latest/sample-data/northwind/ <= postgresdb
 
-> - https://github.com/hienduyph/rust-webapi and https://github.com/driftluo/myblog
+> - https://github.com/hienduyph/rust-webapi
+> - https://github.com/driftluo/myblog
+> - https://github.com/jayy-lmao/rust-cult-graphql-server
 
 - Use it boilerplate: https://github.com/fabienbellanger/actix-sqlx-boilerplate
 - async-graphql with very good approach: https://github.com/jayy-lmao/rust-cult-graphql-server
