@@ -1,3 +1,7 @@
+# Error management
+- [`anyhow`](https://github.com/dtolnay/anyhow) is good for the web application, not for lib
+- [`thiserror`](https://github.com/dtolnay/thiserror) can make the handling error in the web application [like a breeze](https://edgarluque.com/blog/wrapping-errors-in-rust).
+
 # Conventions
 
 https://rust-lang.github.io/api-guidelines/naming.html#ad-hoc-conversions-follow-as_-to_-into_-conventions-c-conv
