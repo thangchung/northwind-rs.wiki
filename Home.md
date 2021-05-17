@@ -13,6 +13,13 @@
 - async-graphql with very good approach: https://github.com/jayy-lmao/rust-cult-graphql-server
 - clean architecture on rs: https://github.com/jayy-lmao/clean-architecture-buckpal-rust
 - UI - nextjs on Tailwind: https://github.com/Charlie85270/tail-kit
+- Others
+  - https://github.com/secretkeysio/jelly-actix-web-starter <= good actix-web starter kit
+  - https://github.com/ozer/barista
+  - https://github.com/EstebanBorai/rust-patterns-ddd
+  - https://github.com/antoinecarton/hexagonal-rust
+  - https://github.com/LemmyNet/lemmy
+  - 
 
 # eCommerce
 - https://vanilla-js-store.netlify.app <= we can borrow the layout of this app
