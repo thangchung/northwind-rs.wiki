@@ -8,6 +8,7 @@
 > - https://github.com/hienduyph/rust-webapi
 > - https://github.com/driftluo/myblog
 > - https://github.com/jayy-lmao/rust-cult-graphql-server
+> - https://github.com/christianfosli/taskboard-rs <= deploy on k8s and terraform
 
 - Use it boilerplate: https://github.com/fabienbellanger/actix-sqlx-boilerplate
 - async-graphql with very good approach: https://github.com/jayy-lmao/rust-cult-graphql-server
