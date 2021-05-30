@@ -8,3 +8,4 @@
 
 # Additionals
 - Sample template with Tailwind css: https://github.com/strapi/strapi-starter-next-ecommerce
+- Admin panel (get and run docker-compose in local): https://github.com/shuup/shuup
