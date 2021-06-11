@@ -1,3 +1,6 @@
+# Web frameworks
+- https://github.com/trillium-rs/trillium - Easy peasy framework to compose everything
+
 # WebAssembly
 - Yew
 - Seed
