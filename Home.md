@@ -1,5 +1,8 @@
 "This project is currently under development, feedback and contributions encouraged!"
 
+> For the purpose of learning rust for web development, we might start another workstream that use `rocket.rs` and `yew` to build up: https://github.com/bradtraversy/proshop_mern (port this to #rustlang)
+> - The OpenApi for #rocket looks promising: https://github.com/GREsau/okapi
+
 # Northwind app
 - https://demos.radzen.com/dashboard
 - https://github.com/radzenhq/radzen-examples/tree/master/NorthwindDashboard
