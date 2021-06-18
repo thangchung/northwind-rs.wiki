@@ -3,6 +3,10 @@
 > For the purpose of learning rust for web development, we might start another workstream that use `rocket.rs` and `yew` to build up: https://github.com/bradtraversy/proshop_mern (port this to #rustlang)
 > - The OpenApi for #rocket looks promising: https://github.com/GREsau/okapi
 
+# quiz-wasm on browser
+- We have an idea that we will use `yew` to write a quiz app and host it on Github pages, the data of quiz will be stored in Github repo, and will trigger to build the new one if we update the data via Github actions
+- The example, that some guys did on nextjs at https://github.com/Devorein/reinforz/blob/master/examples/React%20-%20Optimizing%20Performance.yaml 
+
 # Northwind app
 - https://demos.radzen.com/dashboard
 - https://github.com/radzenhq/radzen-examples/tree/master/NorthwindDashboard
