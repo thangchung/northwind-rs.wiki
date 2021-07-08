@@ -1,3 +1,6 @@
+# Macros
+- https://danielkeep.github.io/tlborm/book/README.html
+
 # Error management
 - [`anyhow`](https://github.com/dtolnay/anyhow) is good for the web application, not for lib
 - [`thiserror`](https://github.com/dtolnay/thiserror) can make the handling error in the web application [like a breeze](https://edgarluque.com/blog/wrapping-errors-in-rust).
